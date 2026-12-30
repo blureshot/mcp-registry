@@ -1,0 +1,15 @@
+name: oshaverify
+type: remote
+meta:
+  category: data
+  tags:
+    - data
+    - workplace-safety
+    - remote
+about:
+  title: OSHAVerify
+  description: Look up OSHA inspections, citations and penalties by employer using US Department of Labor records.
+  icon: https://oshaverify.com/static/img/favicon.svg
+remote:
+  transport_type: streamable-http
+  url: https://oshaverify.com/mcp
