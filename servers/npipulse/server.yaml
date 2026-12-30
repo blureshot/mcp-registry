@@ -1,0 +1,15 @@
+name: npipulse
+type: remote
+meta:
+  category: data
+  tags:
+    - data
+    - healthcare
+    - remote
+about:
+  title: NPIPulse
+  description: Look up US healthcare providers by NPI and check the OIG exclusion list.
+  icon: https://npipulse.com/static/img/favicon.svg
+remote:
+  transport_type: streamable-http
+  url: https://npipulse.com/mcp
