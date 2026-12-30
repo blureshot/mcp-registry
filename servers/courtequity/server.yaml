@@ -1,0 +1,15 @@
+name: courtequity
+type: remote
+meta:
+  category: data
+  tags:
+    - data
+    - real-estate
+    - remote
+about:
+  title: CourtEquity
+  description: Browse US sheriff sale calendars, foreclosure auctions and surplus funds by county.
+  icon: https://courtequity.com/static/favicon.svg
+remote:
+  transport_type: streamable-http
+  url: https://courtequity.com/mcp
